@@ -1,0 +1,18 @@
+# Pinned to the versions this project was actually developed and tested against.
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+streamlit==1.45.1
+joblib==1.4.2
+
+# Stage 3 only (question -> SQL -> answer). Everything in parts 1 and 2 runs
+# without these.
+#
+# `google-genai` is the current unified Google Gen AI SDK. The older
+# `google-generativeai` package is deprecated - it is a different import
+# (`google.generativeai` vs `google.genai`) and a different API surface, so
+# installing the wrong one fails at import, not at runtime.
+google-genai==2.16.0
+python-dotenv==1.0.1
+
+# sqlite3 is in the Python standard library - deliberately not listed here.
